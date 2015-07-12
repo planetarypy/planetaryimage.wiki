@@ -27,3 +27,8 @@ pyramids (support for any image)
 Need to add more metadata reads...?
 
 
+## Test and Documentation Requirements
+* Tests must be implemented/executed with [PyTest](http://pytest.org/latest/)
+* Docstrings must be in [numpydoc format](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt)
+* The packages `sphinx` and  `numpydoc` should be development dependencies (in cookiecutter template!).
+* Validity of all doctests (in code or docs) must be validated by continuous integration.
