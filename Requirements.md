@@ -32,3 +32,5 @@ Need to add more metadata reads...?
 * Docstrings must be in [numpydoc format](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt)
 * The packages `sphinx` and  `numpydoc` should be development dependencies (in cookiecutter template!).
 * Validity of all doctests (in code or docs) must be validated by continuous integration.
+
+Currently, the [planetaryimage package](https://github.com/planetarypy/planetaryimage) adheres to these requirements.  Look at the `numpydoc` docstrings, the docs, the tests, the `Makefile`, `tox.ini` and `.travis.yml` for examples.
