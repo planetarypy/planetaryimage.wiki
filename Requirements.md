@@ -3,8 +3,8 @@
 * Numpy out
 * Pep8-ish
 * Sphinx and NumpyDoc
-* Travis-CI
-* Tox testing  (build out test files, Austin students, ISIS tests)
+* Travis-CI (2.7+)
+* Tox testing  (build out test files, Austin students, ISIS tests, 2.7+)
 * minimize external dep.
 * BSD
 * Model after AstroPy
